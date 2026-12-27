@@ -1,5 +1,9 @@
 # MediGuide
 
+**[Try the live symptom log ↗](https://mediguide.sofianebelhia150.workers.dev/)**
+
+Choose sample symptoms, save a simulated checkup and open its history. The public demo runs in your browser without a sign-in and resets on refresh. The setup below covers the Supabase-backed application.
+
 MediGuide is a work-in-progress symptom log demo. A signed-in user can enter symptoms, save a **simulated** checkup, and review their own history. It is useful for demonstrating authentication and private record storage. It does **not** analyze symptoms, diagnose conditions, use AI or medical databases, assess severity, or recommend treatment.
 
 ## Current features and limits
